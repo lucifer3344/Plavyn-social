@@ -5,6 +5,17 @@ Every day: 9 AM IST one feed post (Saturdays: a carousel) and one story; 7 PM IS
 Goal: grow followers. Reels reach non-followers; image posts mostly reach existing followers (in Nov 2026 images reached ~0, reels 1–31).
 
 ## Learnings (from weekly reports — follow these; the Monday report updates them)
+Week to 2026-11-30: still 1 follower, 4th flat week. **0 reels again — the evening reel scheduled task does not exist**
+(checked the scheduled-task list on 11-30: only "Plavyn daily Instagram" and "Plavyn weekly growth report"). The 11-23 note
+below saying it was created is wrong. 7 feed posts (6 images + c02 carousel) reached 2 accounts in total (d17, d18: 1 each).
+No comments, saves, shares or follows in 3 weeks.
+- **Until a reel task really runs, the account is not growing.** Every non-zero reach week came from reels. The weekly report
+  must check the scheduled-task list (not the playbook text) for an evening reel task and alert if it's missing.
+- Stuck reels re-dated to 12-01..12-05 alternating cards/demo: r10 curing (cards), r7 measure, r8 whatsapp (cards), r4 rfi, r9
+  submittals. r4 kept off 12-01 (d23 RFI feed day). r4's "a site tip every day" CTA replaced (not true while reels don't post).
+- Feed images with 1 follower get almost no distribution, whatever the caption/hashtags. Don't spend more effort on feed
+  formats until reels have run daily for 2 weeks; then compare.
+
 Week to 2026-11-23: still 1 follower. **0 reels posted → total reach 0.** All 7 feed posts (incl. the c01 carousel) reached 0,
 for the third week running. Account reach for the whole week: 2.
 - **The evening reel run had no scheduled task until 11-23.** Before that only the 9 AM daily-post task existed, so reels only went out when run by hand

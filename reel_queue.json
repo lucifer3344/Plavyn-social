@@ -34,7 +34,7 @@
     "media_id": "17887004871652463"
   },
   {
-    "date": "2026-11-23",
+    "date": "2026-12-01",
     "id": "r10-curing",
     "video": "reels/out/r10-curing.mp4",
     "cover": "reels/out/r10-curing-cover.jpg",
@@ -42,23 +42,7 @@
     "media_id": null
   },
   {
-    "date": "2026-11-24",
-    "id": "r4-rfi-on-record",
-    "video": "reels/out/r4-rfi-on-record.mp4",
-    "cover": "reels/out/r4-rfi-on-record-cover.jpg",
-    "caption": "Stop asking RFIs on phone calls.\n\nA question asked on a call is forgotten by Friday. In Plavyn every RFI is written down, sent to the right consultant with a due date, and the answer stays on record for the next person on site.\n\nFollow @plavyn_1 for a site tip every day.\n\n#rfi #architects #structuralengineering #siteengineer #constructionindia",
-    "media_id": null
-  },
-  {
-    "date": "2026-11-25",
-    "id": "r8-whatsapp-site",
-    "video": "reels/out/r8-whatsapp-site.mp4",
-    "cover": "reels/out/r8-whatsapp-site-cover.jpg",
-    "caption": "Your site runs on WhatsApp if…\n\nThe latest drawing is \"somewhere in the group\". Snag photos sink under good-morning messages. Nobody can say if the RFI was answered.\n\nTag the site engineer who needs to see this.\n\n#siteengineer #civilengineering #architects #sitelife #constructionindia",
-    "media_id": null
-  },
-  {
-    "date": "2026-11-26",
+    "date": "2026-12-02",
     "id": "r7-measure",
     "video": "reels/out/r7-measure.mp4",
     "cover": "reels/out/r7-measure-cover.jpg",
@@ -66,7 +50,23 @@
     "media_id": null
   },
   {
-    "date": "2026-11-27",
+    "date": "2026-12-03",
+    "id": "r8-whatsapp-site",
+    "video": "reels/out/r8-whatsapp-site.mp4",
+    "cover": "reels/out/r8-whatsapp-site-cover.jpg",
+    "caption": "Your site runs on WhatsApp if…\n\nThe latest drawing is \"somewhere in the group\". Snag photos sink under good-morning messages. Nobody can say if the RFI was answered.\n\nTag the site engineer who needs to see this.\n\n#siteengineer #civilengineering #architects #sitelife #constructionindia",
+    "media_id": null
+  },
+  {
+    "date": "2026-12-04",
+    "id": "r4-rfi-on-record",
+    "video": "reels/out/r4-rfi-on-record.mp4",
+    "cover": "reels/out/r4-rfi-on-record-cover.jpg",
+    "caption": "Stop asking RFIs on phone calls.\n\nA question asked on a call is forgotten by Friday. In Plavyn every RFI is written down, sent to the right consultant with a due date, and the answer stays on record for the next person on site.\n\nSend this to the consultant who answers your RFIs.\n\n#rfi #architects #structuralengineering #siteengineer #constructionindia",
+    "media_id": null
+  },
+  {
+    "date": "2026-12-05",
     "id": "r9-submittals",
     "video": "reels/out/r9-submittals.mp4",
     "cover": "reels/out/r9-submittals-cover.jpg",

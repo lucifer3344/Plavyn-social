@@ -77,6 +77,49 @@
       "reels": 2,
       "note": "reel reach updated from 41 to 44 (r6 now 26, r5 18)"
     },
-    "notes": "No reels posted this week: there is no scheduled task for the 7 PM reel run (only the 9 AM daily post task exists), so r8/r7/r10/r4/r9 sat unposted. All 7 feed posts incl. carousel c01 reached 0. Re-dated the 5 stuck reels to 2026-11-24..28, cards first."
+    "notes": "No reels posted this week: there is no scheduled task for the 7 PM reel run (only the 9 AM daily post task exists), so r8/r7/r10/r4/r9 sat unposted. All 7 feed posts incl. carousel c01 reached 0. Re-dated the 5 stuck reels to 2026-11-24..28, cards first.",
+    "prev_week_note_correction": "2026-11-30 check: no 'Plavyn evening reel' scheduled task exists; the 11-23 note that it was created was wrong."
+  },
+  {
+    "date": "2026-11-30",
+    "week": "2026-11-24..2026-11-30",
+    "followers": 1,
+    "follows": 9,
+    "media_count": 54,
+    "posts_this_week": {
+      "images": 6,
+      "reels": 0,
+      "carousels": 1
+    },
+    "total_reach": 2,
+    "reel_reach": 0,
+    "image_reach": 2,
+    "carousel_reach": 0,
+    "account_reach_daily_sum": 1,
+    "reach_non_followers": 1,
+    "views_non_followers": 4,
+    "saves": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "follows_from_posts": 0,
+    "best": {
+      "id": "d18-curing",
+      "media_id": "17978925633177985",
+      "reach": 1,
+      "views": 2
+    },
+    "worst_reel": null,
+    "prev_week": {
+      "range": "2026-11-17..2026-11-23",
+      "followers": 1,
+      "total_reach": 0,
+      "reel_reach": 0,
+      "image_reach": 0,
+      "images": 6,
+      "reels": 0,
+      "carousels": 1
+    },
+    "notes": "Second week with 0 reels: the evening reel scheduled task does not exist (only daily post + weekly report tasks). r10/r4/r8/r7/r9 still unposted; re-dated to 12-01..12-05 (cards/demo alternating, off same-day feed topics). r4 CTA 'a site tip every day' replaced (overpromise). No comments in 3 weeks."
   }
 ]
