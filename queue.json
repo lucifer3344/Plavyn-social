@@ -301,5 +301,85 @@
     "post_media_id": null,
     "story_media_id": null,
     "alt_text": "Carousel cover: before you tile, 5 checks for site engineers. Waterproofing passed, pipes tested, slope to the drain, base level and plumb, layout and shade."
+  },
+  {
+    "date": "2026-12-06",
+    "id": "d27-shop-drawings",
+    "post": "out/d27-shop-drawings-post.jpg",
+    "story": "out/d27-shop-drawings-story.jpg",
+    "caption": "Architects and consultants: shop drawings waiting on you?\n\nIn Plavyn each submittal, from rebar shop drawings to façade samples, shows who it's with, when the review is due, and the decision: approved as noted, or revise and resubmit. The site sees the same list you do.\n\nSend this to the consultant whose review queue lives in email.\n\n#architects #shopdrawings #submittals #projectmanager #constructionindia",
+    "post_media_id": null,
+    "story_media_id": null,
+    "alt_text": "Plavyn submittals screen on an iPhone: shop drawings, method statements and samples sent to the architect and structural consultant, with review due dates and decisions."
+  },
+  {
+    "date": "2026-12-07",
+    "id": "d28-snags-never-close",
+    "post": "out/d28-snags-never-close-post.jpg",
+    "story": "out/d28-snags-never-close-story.jpg",
+    "caption": "Snag list that never gets shorter? Here's why.\n\nNo photo, no location on the drawing, no single owner, no due date, marked fixed but never checked, or kept in one person's notebook. Fix any one of these and the list starts moving.\n\nWhich one is on your site? Tell us in the comments.\n\n#snagging #qualitycontrol #siteengineer #projectmanager #constructionindia",
+    "post_media_id": null,
+    "story_media_id": null,
+    "alt_text": "Site pain card for site engineers and project managers: six reasons a construction snag list never closes."
+  },
+  {
+    "date": "2026-12-08",
+    "id": "d29-architect-site-visit",
+    "post": "out/d29-architect-site-visit-post.jpg",
+    "story": "out/d29-architect-site-visit-story.jpg",
+    "caption": "Architect's site visit: 6 checks before you leave.\n\nIs the site on the current drawing? Setting out and levels as drawn? Openings and sill heights right? Finishes matching approved samples? Services in before walls close? And every observation written down with an owner, not just said out loud.\n\nSave this for your next site visit.\n\n#architects #constructiondrawings #qualitycontrol #constructionmanagement #constructionindia",
+    "post_media_id": null,
+    "story_media_id": null,
+    "alt_text": "Checklist card for architects and consultants: six things to check on a construction site visit, from the current drawing to recording observations."
+  },
+  {
+    "date": "2026-12-09",
+    "id": "d30-deshuttering",
+    "post": "out/d30-deshuttering-post.jpg",
+    "story": "out/d30-deshuttering-story.jpg",
+    "caption": "Site engineer tip: when to strike formwork, as per IS 456.\n\nIS 456 (cl. 11.3.1) gives minimum stripping times for OPC concrete in normal weather: 16–24 h for walls, columns and beam sides, 3 days for slab soffits and 7 for beam soffits with props refixed, then 7 or 14 days for slab props and 14 or 21 days for beam props depending on span. Cold weather or other cements need longer: your structural engineer has the final word.\n\nSave this for your next slab.\n\n#siteengineer #rcc #concrete #structuralengineering #constructionindia",
+    "post_media_id": null,
+    "story_media_id": null,
+    "alt_text": "IS 456 site tip card for site engineers and civil engineering teams: minimum formwork stripping times for walls, slab and beam soffits and props."
+  },
+  {
+    "date": "2026-12-10",
+    "id": "d31-snag-comments",
+    "post": "out/d31-snag-comments-post.jpg",
+    "story": "out/d31-snag-comments-story.jpg",
+    "caption": "Snag list discussions that stay on the snag.\n\nIn Plavyn each snag carries its issue, location, status, priority, owner, due date and comments in one place, so the conversation about the fire door gap is on the fire door gap, not in a group chat.\n\nSend this to your site engineer.\n\n#snagging #siteengineer #qualitycontrol #constructionmanagement #constructionindia",
+    "post_media_id": null,
+    "story_media_id": null,
+    "alt_text": "Plavyn snag detail on an iPhone for site engineers: issue, location, status, priority, assignee, due date and comments on one construction snag."
+  },
+  {
+    "date": "2026-12-11",
+    "id": "d32-your-drive",
+    "post": "out/d32-your-drive-post.jpg",
+    "story": "out/d32-your-drive-story.jpg",
+    "caption": "Build in public: your construction drawings stay in your own drive.\n\nWe built Plavyn so a project team connects its own OneDrive or Google Drive and shares Drawings and Diary from there. The project's files live with the project.\n\nWhere does your team keep drawings today? Tell us in the comments.\n\n#constructiondrawings #architects #projectmanager #constructionmanagement #constructionindia",
+    "post_media_id": null,
+    "story_media_id": null,
+    "alt_text": "Plavyn team screen on an iPhone: connect OneDrive or Google Drive to share construction drawings and the site diary with the architect, consultants and contractor."
+  },
+  {
+    "date": "2026-12-12",
+    "id": "c04-before-false-ceiling",
+    "post": "out/c04-before-false-ceiling-1-post.jpg",
+    "story": "out/c04-before-false-ceiling-1-story.jpg",
+    "caption": "Site engineer checklist: before you close the false ceiling, 5 checks.\n\nWhat's above is hard to reach later. Services tested, ducts and trays on their own supports, access panels as per the reflected ceiling plan, level checked against the drawing, and photos of everything before the boards go up. Follow your spec and consultant where they differ.\n\nSave this for your next interiors floor.\n\n#siteengineer #interiorfinishing #mep #architects #constructionindia",
+    "post_media_id": null,
+    "story_media_id": null,
+    "alt_text": "Carousel cover: before you close the false ceiling, 5 checks for site engineers and architects. Services tested, supports, access panels, level, photos.",
+    "type": "carousel",
+    "slides": [
+      "out/c04-before-false-ceiling-1-post.jpg",
+      "out/c04-before-false-ceiling-2-post.jpg",
+      "out/c04-before-false-ceiling-3-post.jpg",
+      "out/c04-before-false-ceiling-4-post.jpg",
+      "out/c04-before-false-ceiling-5-post.jpg",
+      "out/c04-before-false-ceiling-6-post.jpg",
+      "out/c04-before-false-ceiling-7-post.jpg"
+    ]
   }
 ]

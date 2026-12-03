@@ -1,0 +1,16 @@
+{
+  "id": "d27-shop-drawings",
+  "kind": "device",
+  "mark": "SUBMITTALS · CONSULTANTS",
+  "headline": "Shop drawings\n*waiting on you?*",
+  "headlineSize": 96,
+  "sub": "Each submittal shows who it's with, when the review is due, and the decision.",
+  "media": {
+    "img": "assets/screens/10-submittals.png",
+    "y0": 0,
+    "y1": 1500,
+    "width": 820
+  },
+  "storyMark": "NEW POST",
+  "storyFoot": "NEW ON THE FEED · @PLAVYN_1"
+}

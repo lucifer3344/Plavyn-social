@@ -1,0 +1,17 @@
+{
+  "id": "c04-before-false-ceiling-7",
+  "kind": "device",
+  "mark": "CHECKLISTS",
+  "headline": "Check it on site.\n*Room by room.*",
+  "sub": "Each checklist shows pass, fail and what's still to do.",
+  "media": {
+    "img": "assets/screens/09-checklists.png",
+    "y0": 180,
+    "y1": 1100,
+    "width": 820
+  },
+  "formats": [
+    "post"
+  ],
+  "headlineSize": 92
+}

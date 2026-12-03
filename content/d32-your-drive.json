@@ -1,0 +1,16 @@
+{
+  "id": "d32-your-drive",
+  "kind": "device",
+  "mark": "BUILD IN PUBLIC",
+  "headline": "Your drawings,\n*in your own drive.*",
+  "headlineSize": 92,
+  "sub": "Connect OneDrive or Google Drive to share Drawings and Diary with the team.",
+  "media": {
+    "img": "assets/screens/11-team.png",
+    "y0": 0,
+    "y1": 1500,
+    "width": 820
+  },
+  "storyMark": "NEW POST",
+  "storyFoot": "NEW ON THE FEED · @PLAVYN_1"
+}

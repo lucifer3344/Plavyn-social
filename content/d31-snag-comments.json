@@ -1,0 +1,16 @@
+{
+  "id": "d31-snag-comments",
+  "kind": "device",
+  "mark": "SNAGS · DETAIL",
+  "headline": "Talk about the snag\n*on the snag.*",
+  "headlineSize": 88,
+  "sub": "Status, priority, owner, due date and comments, all on one snag.",
+  "media": {
+    "img": "assets/screens/15-snag-detail.png",
+    "y0": 180,
+    "y1": 2700,
+    "width": 720
+  },
+  "storyMark": "NEW POST",
+  "storyFoot": "NEW ON THE FEED · @PLAVYN_1"
+}
