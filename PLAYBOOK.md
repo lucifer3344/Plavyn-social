@@ -5,6 +5,16 @@ Every day: 9 AM IST one feed post (Saturdays: a carousel) and one story; 7 PM IS
 Goal: grow followers. Reels reach non-followers; image posts mostly reach existing followers (in Nov 2026 images reached ~0, reels 1–31).
 
 ## Learnings (from weekly reports — follow these; the Monday report updates them)
+Week to 2026-12-07: **2 followers (+1, the first gain in 5 weeks).** Still 0 reels (third week; there is still no evening reel
+scheduled task, only "Plavyn daily Instagram" and "Plavyn weekly growth report"). 7 feed items reached 4 accounts in total
+(d24 site diary 1, d26 why-plavyn 1, c03 tiling carousel 1 + 1 on its duplicate). 0 comments, saves, shares or follows.
+- **Duplicate posts:** c03, d27 and d28 are each on the grid twice. The daily run logged "request limit, left null" but both
+  attempts published. Ids now recorded in queue.json; Daily run step 7 now says to check before retrying. Never delete; Kaushal
+  can remove the extras by hand.
+- Stuck reels re-dated again to 12-08..12-12 (r10 cards, r7 demo, r8 cards, r4 demo, r9 demo); no clash with same-day feed topics.
+- Architect-facing feed posts (d23 RFIs, d27 shop drawings) reached 0, same as everything else; with 2 followers this says nothing
+  about the topic. Judge architect vs engineer content only once reels run.
+
 Week to 2026-11-30: still 1 follower, 4th flat week. **0 reels again — the evening reel scheduled task does not exist**
 (checked the scheduled-task list on 11-30: only "Plavyn daily Instagram" and "Plavyn weekly growth report"). The 11-23 note
 below saying it was created is wrong. 7 feed posts (6 images + c02 carousel) reached 2 accounts in total (d17, d18: 1 each).
@@ -51,6 +61,10 @@ not generic "construction motivation" audiences — reach from those doesn't tur
   bar: engineers follow pages that teach them or speak their site life, not product pages.
 - Global apps (Procore, Fieldwire, PlanRadar, Autodesk Construction Cloud) post polished product + jobsite content for US/EU
   audiences; little is India-specific or architect-facing.
+- *Onsite* (Indian construction-management app, iOS/Android) is the other India-first competitor; like Powerplay it leans
+  on contractor finance, materials and labour, not drawings/design coordination. (Check 2026-12-07: a quick web check found
+  no new content format from Powerplay, Onsite, Procore, Fieldwire or PlanRadar worth copying; the gap stays the same —
+  nobody posts India-specific, architect-facing drawing/RFI content in short, tip-first reels.)
 - Indian "construction" creators are mostly home-builders, machinery or lifestyle pages — few speak to architects + site teams.
 
 **How we beat them (our lane):**
@@ -99,7 +113,11 @@ architect is the fastest way to reach architects' followers.
    If the entry has `"type": "carousel"`, use `create_carousel_post` with `image_urls` = the links of `slides` (in order) instead.
 6. Write both media ids into the entry (`story_media_id`, `post_media_id`), commit
    `Posted <date>: <id>` and push.
-7. If a post fails, do not retry more than once. Leave the ids null so tomorrow's run catches up, and report the error.
+7. If a post fails, do not retry more than once. **Before any retry, and before leaving an id null, check whether it went up anyway:**
+   `get_data` (connector `instagram`, fields `media_id`, `media_caption`, `date`, last 2 days) and look for a post whose caption
+   matches. A "request limit" error does NOT mean nothing was posted: on 12-05, 12-06 and 12-07 each feed post was published
+   twice while the run logged a failure. If a match exists, record its id (and any second copy as `post_media_id_duplicate`)
+   and don't retry. Only leave the ids null when no match exists, and report the error.
 8. Reply to comments (see "Comments" below), commit `replied.json` with the posting commit.
 
 ## Refilling the queue (when fewer than 3 future entries are left)

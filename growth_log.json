@@ -120,6 +120,49 @@
       "reels": 0,
       "carousels": 1
     },
-    "notes": "Second week with 0 reels: the evening reel scheduled task does not exist (only daily post + weekly report tasks). r10/r4/r8/r7/r9 still unposted; re-dated to 12-01..12-05 (cards/demo alternating, off same-day feed topics). r4 CTA 'a site tip every day' replaced (overpromise). No comments in 3 weeks."
+    "notes": "Second week with 0 reels: the evening reel scheduled task does not exist (only daily post + weekly report tasks). r10/r4/r8/r7/r9 still unposted; re-dated to 12-01..12-05 (cards/demo alternating, off same-day feed topics). r4 CTA 'a site tip every day' replaced (overpromise). No comments in 3 weeks.",
+    "prev_week_correction_2026_12_07": "d21-old-revision reach now 1, so week total_reach 3 (image 3)."
+  },
+  {
+    "date": "2026-12-07",
+    "week": "2026-12-01..2026-12-07",
+    "followers": 2,
+    "follows": 13,
+    "media_count": 67,
+    "posts_this_week": {
+      "images": 6,
+      "reels": 0,
+      "carousels": 1,
+      "duplicate_posts": 3
+    },
+    "total_reach": 4,
+    "reel_reach": 0,
+    "image_reach": 2,
+    "carousel_reach": 2,
+    "account_reach_non_followers_daily_sum": 4,
+    "views_non_followers_daily_sum": 4,
+    "saves": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "follows_from_posts": 0,
+    "best": {
+      "id": "c03-before-tiling",
+      "media_id": "18454045825130573",
+      "reach": 1,
+      "note": "tie at reach 1 with d24-site-diary, d26-why-plavyn and c03's duplicate"
+    },
+    "worst_reel": null,
+    "prev_week": {
+      "range": "2026-11-24..2026-11-30",
+      "followers": 1,
+      "total_reach": 3,
+      "reel_reach": 0,
+      "image_reach": 3,
+      "images": 6,
+      "reels": 0,
+      "carousels": 1
+    },
+    "notes": "Third week with 0 reels: still no evening reel scheduled task (only daily post + weekly report exist). Followers 1 -> 2. Feed posts on 12-05, 12-06, 12-07 were published twice each although the daily run logged 'request limit' failures; queue showed them as unposted, so they would have been posted a third time. Recorded both ids; re-dated stuck reels to 12-08..12-12. No comments."
   }
 ]
