@@ -1,0 +1,17 @@
+{
+  "id": "c05-before-toilet-waterproofing-7",
+  "kind": "device",
+  "mark": "CHECKLISTS",
+  "headline": "Make it a checklist.\n*Pass, fail, N/A.*",
+  "sub": "A failed check raises a snag right from the list.",
+  "media": {
+    "img": "assets/screens/18-checklist-detail.png",
+    "y0": 0,
+    "y1": 1500,
+    "width": 820
+  },
+  "formats": [
+    "post"
+  ],
+  "headlineSize": 88
+}

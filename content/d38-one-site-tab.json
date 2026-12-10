@@ -1,0 +1,16 @@
+{
+  "id": "d38-one-site-tab",
+  "kind": "device",
+  "mark": "BUILD IN PUBLIC",
+  "headline": "One Site tab.\n*Five lists.*",
+  "headlineSize": 104,
+  "sub": "Snags, RFIs, tasks, checklists and submittals, side by side for each project.",
+  "media": {
+    "img": "assets/screens/06-tasks-list.png",
+    "y0": 0,
+    "y1": 1500,
+    "width": 820
+  },
+  "storyMark": "NEW POST",
+  "storyFoot": "NEW ON THE FEED · @PLAVYN_1"
+}

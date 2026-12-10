@@ -1,0 +1,16 @@
+{
+  "id": "d34-snag-or-rfi",
+  "kind": "device",
+  "mark": "DRAWINGS · PINS",
+  "headline": "Tap the drawing.\n*Snag or RFI.*",
+  "headlineSize": 92,
+  "sub": "Mark the exact spot on the sheet, then log a snag or raise an RFI from it.",
+  "media": {
+    "img": "assets/screens/pin-chooser.png",
+    "y0": 150,
+    "y1": 1950,
+    "width": 760
+  },
+  "storyMark": "NEW POST",
+  "storyFoot": "NEW ON THE FEED · @PLAVYN_1"
+}

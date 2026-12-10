@@ -387,5 +387,85 @@
       "out/c04-before-false-ceiling-6-post.jpg",
       "out/c04-before-false-ceiling-7-post.jpg"
     ]
+  },
+  {
+    "date": "2026-12-13",
+    "id": "d33-design-intent",
+    "post": "out/d33-design-intent-post.jpg",
+    "story": "out/d33-design-intent-story.jpg",
+    "caption": "Architects: design intent vs what got built. Six ways the gap opens.\n\nAn old revision on site, a verbal change nobody drew, an RFI answered on a call, a shop drawing not yet approved, a sketch in place of the drawing, a mock-up skipped. Each one is small. Together they're the snag list at handover.\n\nWhich one have you seen this month? Tell us in the comments.\n\n#architects #constructiondrawings #rfi #projectmanager #constructionindia",
+    "post_media_id": null,
+    "story_media_id": null,
+    "alt_text": "Site pain card for architects and consultants: six reasons what gets built on an Indian construction site drifts from the design intent."
+  },
+  {
+    "date": "2026-12-14",
+    "id": "d34-snag-or-rfi",
+    "post": "out/d34-snag-or-rfi-post.jpg",
+    "story": "out/d34-snag-or-rfi-story.jpg",
+    "caption": "Construction drawings you can act on: tap the spot, then log a snag or raise an RFI.\n\nIn Plavyn you mark the exact place on the sheet and choose what it is. The snag or RFI keeps its location on the drawing, so nobody has to describe \"near the second column from the left\".\n\nSend this to the engineer who marks up drawings by hand.\n\n#constructiondrawings #siteengineer #snagging #rfi #constructionindia",
+    "post_media_id": null,
+    "story_media_id": null,
+    "alt_text": "Plavyn on an iPhone: a construction drawing with a 'Mark this spot' menu to log a snag or raise an RFI, for site engineers and architects."
+  },
+  {
+    "date": "2026-12-15",
+    "id": "d35-cover-is456",
+    "post": "out/d35-cover-is456-post.jpg",
+    "story": "out/d35-cover-is456-story.jpg",
+    "caption": "Site engineer tip: nominal cover to reinforcement, as per IS 456.\n\nTable 16 sets cover by exposure: mild 20 mm, moderate 30, severe 45, very severe 50, extreme 75. Columns need at least 40 mm for main bars and footings at least 50 mm. Your structural drawings and spec come first; check cover blocks before every pour.\n\nSave this for your next slab.\n\n#civilengineering #rcc #concrete #structuralengineering #constructionindia",
+    "post_media_id": null,
+    "story_media_id": null,
+    "alt_text": "Site tip card for civil and site engineers: IS 456 nominal cover to reinforcement by exposure condition, plus columns and footings."
+  },
+  {
+    "date": "2026-12-16",
+    "id": "d36-drawing-status",
+    "post": "out/d36-drawing-status-post.jpg",
+    "story": "out/d36-drawing-status-story.jpg",
+    "caption": "Architects: is site working off the drawing sent for approval, or the IFC one?\n\nIn Plavyn every sheet shows its discipline, status and version, and the drawing list says which one is approved for construction. One look tells the site team what to build from.\n\nSend this to your architect.\n\n#architects #constructiondrawings #siteengineer #constructionmanagement #constructionindia",
+    "post_media_id": null,
+    "story_media_id": null,
+    "alt_text": "Plavyn drawing list on an iPhone showing architecture and structural construction drawings with status (sent for approval, IFC approved) and version."
+  },
+  {
+    "date": "2026-12-17",
+    "id": "d37-meeting-actions",
+    "post": "out/d37-meeting-actions-post.jpg",
+    "story": "out/d37-meeting-actions-story.jpg",
+    "caption": "Project manager pain: site meeting actions that never happen.\n\nMinutes sent days later, \"someone\" will do it, no date, lost in a busy group chat, nobody checks at the next meeting, and the architect's point never written down. Give every action one owner and one date, and the list starts moving.\n\nWhich one is on your site? Tell us in the comments.\n\n#projectmanager #constructionmanagement #siteengineer #architects #constructionindia",
+    "post_media_id": null,
+    "story_media_id": null,
+    "alt_text": "Site pain card for project managers, site engineers and architects: six reasons site meeting action points never get done."
+  },
+  {
+    "date": "2026-12-18",
+    "id": "d38-one-site-tab",
+    "post": "out/d38-one-site-tab-post.jpg",
+    "story": "out/d38-one-site-tab-story.jpg",
+    "caption": "Build in public: one Site tab for construction management.\n\nWe put snags, RFIs, tasks, checklists and submittals side by side in each project, so a site engineer switches lists with one tap instead of switching apps.\n\nWhat else do you keep track of on site? Tell us in the comments.\n\n#constructionmanagement #siteengineer #qualitycontrol #submittals #constructionindia",
+    "post_media_id": null,
+    "story_media_id": null,
+    "alt_text": "Plavyn Site tab on an iPhone with snags, RFIs, tasks, checklists and submittals for a construction project, showing the task list."
+  },
+  {
+    "date": "2026-12-19",
+    "id": "c05-before-toilet-waterproofing",
+    "post": "out/c05-before-toilet-waterproofing-1-post.jpg",
+    "story": "out/c05-before-toilet-waterproofing-1-story.jpg",
+    "caption": "Site engineer checklist: before you waterproof the toilet, 5 checks.\n\nLeaks show up after handover. Plumbing pressure tested, surface prepared, corners and pipe outlets treated, membrane up the walls to the spec height, and a ponding test before filling and tiling. Follow your spec and consultant where they differ.\n\nSave this for your next bathroom floor.\n\n#waterproofing #siteengineer #qualitycontrol #architects #constructionindia",
+    "post_media_id": null,
+    "story_media_id": null,
+    "alt_text": "Carousel cover: before you waterproof the toilet, 5 checks for site engineers and architects. Plumbing test, surface, corners and pipes, wall height, ponding test.",
+    "type": "carousel",
+    "slides": [
+      "out/c05-before-toilet-waterproofing-1-post.jpg",
+      "out/c05-before-toilet-waterproofing-2-post.jpg",
+      "out/c05-before-toilet-waterproofing-3-post.jpg",
+      "out/c05-before-toilet-waterproofing-4-post.jpg",
+      "out/c05-before-toilet-waterproofing-5-post.jpg",
+      "out/c05-before-toilet-waterproofing-6-post.jpg",
+      "out/c05-before-toilet-waterproofing-7-post.jpg"
+    ]
   }
 ]

@@ -1,0 +1,16 @@
+{
+  "id": "d36-drawing-status",
+  "kind": "device",
+  "mark": "ARCHITECTS · DRAWINGS",
+  "headline": "For approval\n*or IFC?*",
+  "headlineSize": 104,
+  "sub": "Every sheet shows its discipline, status and version, so site builds off the right one.",
+  "media": {
+    "img": "assets/screens/03-drawings.png",
+    "y0": 0,
+    "y1": 1000,
+    "width": 820
+  },
+  "storyMark": "NEW POST",
+  "storyFoot": "NEW ON THE FEED · @PLAVYN_1"
+}
