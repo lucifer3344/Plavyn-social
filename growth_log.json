@@ -164,5 +164,50 @@
       "carousels": 1
     },
     "notes": "Third week with 0 reels: still no evening reel scheduled task (only daily post + weekly report exist). Followers 1 -> 2. Feed posts on 12-05, 12-06, 12-07 were published twice each although the daily run logged 'request limit' failures; queue showed them as unposted, so they would have been posted a third time. Recorded both ids; re-dated stuck reels to 12-08..12-12. No comments."
+  },
+  {
+    "date": "2026-12-14",
+    "week": "2026-12-08..2026-12-14",
+    "followers": 2,
+    "follows": 59,
+    "media_count": 81,
+    "posts_this_week": {
+      "images": 6,
+      "reels": 0,
+      "carousels": 1,
+      "duplicate_posts": 0
+    },
+    "total_reach": 5,
+    "reel_reach": 0,
+    "image_reach": 4,
+    "carousel_reach": 1,
+    "account_reach_daily_sum": 6,
+    "account_reach_non_followers_daily_sum": 2,
+    "views_non_followers_daily_sum": 3,
+    "saves": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "follows_from_posts": 0,
+    "best": {
+      "id": "c04-before-false-ceiling",
+      "media_id": "18078386579602539",
+      "reach": 1,
+      "views": 4,
+      "note": "tie at reach 1 with d29, d30, d32, d33; c04 is the only post with more than 1 view (slides swiped)"
+    },
+    "worst_reel": null,
+    "prev_week": {
+      "range": "2026-12-01..2026-12-07",
+      "followers": 2,
+      "total_reach": 4,
+      "reel_reach": 0,
+      "image_reach": 2,
+      "carousel_reach": 2,
+      "images": 6,
+      "reels": 0,
+      "carousels": 1
+    },
+    "notes": "Fourth week with 0 reels: scheduled-task list on 12-14 still has no evening reel task (only 'Plavyn daily Instagram' and 'Plavyn weekly growth report'). Followers flat at 2. Follows jumped 13 -> 59 (not done by any scheduled task). No duplicate feed posts this week. 0 comments. d34 (posted today) not yet measured. Re-dated stuck reels to 12-15..12-19 (r8 cards, r4 demo, r10 cards, r7 demo, r9 demo)."
   }
 ]

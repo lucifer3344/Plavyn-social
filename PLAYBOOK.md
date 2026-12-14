@@ -5,6 +5,18 @@ Every day: 9 AM IST one feed post (Saturdays: a carousel) and one story; 7 PM IS
 Goal: grow followers. Reels reach non-followers; image posts mostly reach existing followers (in Nov 2026 images reached ~0, reels 1–31).
 
 ## Learnings (from weekly reports — follow these; the Monday report updates them)
+Week to 2026-12-14: **2 followers (flat).** 0 reels for the **fourth** week (scheduled-task list checked 12-14: still only
+"Plavyn daily Instagram" and "Plavyn weekly growth report"). 7 feed items reached 5 accounts (d29 architect visit, d30
+deshuttering, d32 your drive, c04 false-ceiling carousel, d33 design intent: 1 each; d31 0; d34 too new). 0 comments, saves,
+shares, follows. No duplicate posts this week (the check-before-retry rule held).
+- **c04 carousel: reach 1 but 4 views** — the only feed item where someone looked at more than one frame. Checklist carousels
+  are the one feed format showing any depth; keep the Saturday carousel and make it the feed format of choice for checklists.
+- Architect-facing (d29, d33) and engineer-facing (d30) feed posts each reached 1: no difference at this scale.
+- Follows (accounts we follow) jumped 13 → 59 this week; no scheduled task does this, so it was done by hand.
+- Stuck reels re-dated to 12-15..12-19: r8 whatsapp (cards), r4 rfi (demo), r10 curing (cards), r7 measure (demo), r9
+  submittals (demo). None shares a topic with that day's feed post (d35 cover, d36 drawing status, d37 meetings, d38 site tab,
+  c05 toilet waterproofing). Don't make new reels until these five have posted.
+
 Week to 2026-12-07: **2 followers (+1, the first gain in 5 weeks).** Still 0 reels (third week; there is still no evening reel
 scheduled task, only "Plavyn daily Instagram" and "Plavyn weekly growth report"). 7 feed items reached 4 accounts in total
 (d24 site diary 1, d26 why-plavyn 1, c03 tiling carousel 1 + 1 on its duplicate). 0 comments, saves, shares or follows.
