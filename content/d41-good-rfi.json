@@ -1,0 +1,17 @@
+{
+  "id": "d41-good-rfi",
+  "kind": "list",
+  "mark": "ARCHITECTS · RFIs",
+  "headline": "Write an RFI they can\n*answer in one go.*",
+  "headlineSize": 80,
+  "items": [
+    "Drawing number and revision",
+    "Exact spot: level, grid, room",
+    "One question per RFI",
+    "A photo or a marked-up detail",
+    "What you suggest, if you have a fix",
+    "The date you need it, and what it holds up"
+  ],
+  "storyMark": "NEW POST",
+  "storyFoot": "NEW ON THE FEED · @PLAVYN_1"
+}

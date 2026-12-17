@@ -1,0 +1,16 @@
+{
+  "id": "d44-indian-floors",
+  "kind": "device",
+  "mark": "BUILD IN PUBLIC",
+  "headline": "Refuge floor?\n*It's on the list.*",
+  "headlineSize": 96,
+  "sub": "Basement, podium, typical, refuge, services, terrace: floors the way Indian towers are drawn.",
+  "media": {
+    "img": "assets/screens/02-details.png",
+    "y0": 345,
+    "y1": 1500,
+    "width": 820
+  },
+  "storyMark": "NEW POST",
+  "storyFoot": "NEW ON THE FEED · @PLAVYN_1"
+}

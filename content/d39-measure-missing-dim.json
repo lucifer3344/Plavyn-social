@@ -1,0 +1,16 @@
+{
+  "id": "d39-measure-missing-dim",
+  "kind": "device",
+  "mark": "DRAWINGS · MEASURE",
+  "headline": "Dimension missing?\n*Check the sheet.*",
+  "headlineSize": 88,
+  "sub": "Set the scale from one known length, tap two points, read it in metres and feet-inches.",
+  "media": {
+    "img": "assets/screens/measure.png",
+    "y0": 900,
+    "y1": 1960,
+    "width": 820
+  },
+  "storyMark": "NEW POST",
+  "storyFoot": "NEW ON THE FEED · @PLAVYN_1"
+}

@@ -467,5 +467,85 @@
       "out/c05-before-toilet-waterproofing-6-post.jpg",
       "out/c05-before-toilet-waterproofing-7-post.jpg"
     ]
+  },
+  {
+    "date": "2026-12-20",
+    "id": "d39-measure-missing-dim",
+    "post": "out/d39-measure-missing-dim-post.jpg",
+    "story": "out/d39-measure-missing-dim-story.jpg",
+    "caption": "Construction drawings and the one dimension nobody wrote down.\n\nIn Plavyn you set the scale from one known length, tap two points, and read the distance in metres and feet-inches. Use it for a quick check on site. Written dimensions always come first, and if it matters, raise an RFI.\n\nSend this to the engineer still carrying a scale rule.\n\n#constructiondrawings #siteengineer #civilengineering #projectmanager #constructionindia",
+    "post_media_id": null,
+    "story_media_id": null,
+    "alt_text": "Plavyn measure tool on a floor plan showing 6.00 m and 19 feet 8 inches, for site engineers checking construction drawings."
+  },
+  {
+    "date": "2026-12-21",
+    "id": "d40-lap-is456",
+    "post": "out/d40-lap-is456-post.jpg",
+    "story": "out/d40-lap-is456-story.jpg",
+    "caption": "Site engineer tip: lapping rebar, as per IS 456.\n\nClause 26.2.5 sets the lap by how the bar works: flexural tension, direct tension or compression. Use the smaller bar when sizes differ, stagger the laps, and keep them away from where the stress is highest. Your structural drawings and IS 13920 detailing come first.\n\nSave this for your next bar check.\n\n#rcc #structuralengineering #civilengineering #siteengineer #constructionindia",
+    "post_media_id": null,
+    "story_media_id": null,
+    "alt_text": "Site tip card for civil and site engineers: six IS 456 rules for lapping reinforcement bars, covering lap length, bar size and staggering."
+  },
+  {
+    "date": "2026-12-22",
+    "id": "d41-good-rfi",
+    "post": "out/d41-good-rfi-post.jpg",
+    "story": "out/d41-good-rfi-story.jpg",
+    "caption": "RFI tip for site engineers: make it easy for the architect to answer.\n\nGive the drawing number and revision, the exact spot, one question, a photo or marked-up detail, your suggestion, and the date you need it by. A vague RFI comes back as another question. A clear one comes back as an answer.\n\nArchitects, what would you add? Tell us in the comments.\n\n#rfi #architects #siteengineer #projectmanager #constructionindia",
+    "post_media_id": null,
+    "story_media_id": null,
+    "alt_text": "Tip card for site engineers and architects: six things to put in an RFI so the consultant can answer it in one go."
+  },
+  {
+    "date": "2026-12-23",
+    "id": "d42-not-fixed-reopen",
+    "post": "out/d42-not-fixed-reopen-post.jpg",
+    "story": "out/d42-not-fixed-reopen-story.jpg",
+    "caption": "Snag list says resolved. The wall says otherwise.\n\nIn Plavyn a resolved snag stays at \"awaiting verification\" until someone checks it. If the fix is good, verify and close. If not, tap \"Not fixed\" and it goes back to open.\n\nSend this to whoever signs off snags on your site.\n\n#snagging #qualitycontrol #siteengineer #constructionmanagement #constructionindia",
+    "post_media_id": null,
+    "story_media_id": null,
+    "alt_text": "Plavyn snag sign-off screen on an iPhone with awaiting verification, verify and close, and not fixed reopen, for site engineers and project managers."
+  },
+  {
+    "date": "2026-12-24",
+    "id": "d43-material-samples",
+    "post": "out/d43-material-samples-post.jpg",
+    "story": "out/d43-material-samples-story.jpg",
+    "caption": "Architects: which samples are approved, and which are still waiting on you?\n\nIn Plavyn each submittal carries its number, its reviewer and the decision: in review, approved as noted, or revise and resubmit. Site can check before the order goes out, instead of asking on a call.\n\nSend this to whoever orders your finishes.\n\n#architects #submittals #interiorfinishing #projectmanager #constructionindia",
+    "post_media_id": null,
+    "story_media_id": null,
+    "alt_text": "Plavyn submittals list on an iPhone showing façade glass samples and rebar shop drawings with review status, for architects and project managers."
+  },
+  {
+    "date": "2026-12-25",
+    "id": "d44-indian-floors",
+    "post": "out/d44-indian-floors-post.jpg",
+    "story": "out/d44-indian-floors-story.jpg",
+    "caption": "Build in public: construction drawings, sorted the way Indian towers are built.\n\nBasement, ground, podium, typical, refuge, services, terrace. In Plavyn you add the floors your project has and keep each floor's drawings under it, so nobody scrolls through one long folder.\n\nWhich floor type is missing for your project? Tell us in the comments.\n\n#constructiondrawings #architects #constructionmanagement #sitelife #constructionindia",
+    "post_media_id": null,
+    "story_media_id": null,
+    "alt_text": "Plavyn project screen on an iPhone with floor types for Indian towers: basement, podium, typical floor, refuge floor, services floor and terrace."
+  },
+  {
+    "date": "2026-12-26",
+    "id": "c06-before-slab-pour",
+    "post": "out/c06-before-slab-pour-1-post.jpg",
+    "story": "out/c06-before-slab-pour-1-story.jpg",
+    "caption": "Site engineer checklist: before you pour the slab, 5 checks.\n\nShuttering aligned and braced, rebar as per the current drawing, cover blocks in, conduits and sleeves fixed, and the mix confirmed against the batching ticket. Follow your spec and consultant where they differ.\n\nSave this for your next concrete pour.\n\n#concrete #rcc #siteengineer #qualitycontrol #constructionindia",
+    "post_media_id": null,
+    "story_media_id": null,
+    "alt_text": "Carousel cover: before you pour the slab, 5 checks for site engineers. Shuttering, rebar, cover blocks, conduits and sleeves, concrete mix.",
+    "type": "carousel",
+    "slides": [
+      "out/c06-before-slab-pour-1-post.jpg",
+      "out/c06-before-slab-pour-2-post.jpg",
+      "out/c06-before-slab-pour-3-post.jpg",
+      "out/c06-before-slab-pour-4-post.jpg",
+      "out/c06-before-slab-pour-5-post.jpg",
+      "out/c06-before-slab-pour-6-post.jpg",
+      "out/c06-before-slab-pour-7-post.jpg"
+    ]
   }
 ]

@@ -1,0 +1,16 @@
+{
+  "id": "d43-material-samples",
+  "kind": "device",
+  "mark": "ARCHITECTS · SUBMITTALS",
+  "headline": "Is that sample\n*approved yet?*",
+  "headlineSize": 100,
+  "sub": "Samples, data sheets and shop drawings, each with its reviewer and decision.",
+  "media": {
+    "img": "assets/screens/10-submittals.png",
+    "y0": 480,
+    "y1": 1580,
+    "width": 820
+  },
+  "storyMark": "NEW POST",
+  "storyFoot": "NEW ON THE FEED · @PLAVYN_1"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "d42-not-fixed-reopen",
+  "kind": "device",
+  "mark": "SNAGS · SIGN-OFF",
+  "headline": "Not fixed?\n*Reopen it.*",
+  "headlineSize": 104,
+  "sub": "Every resolved snag waits for a check. Verify and close it, or send it back.",
+  "media": {
+    "img": "assets/screens/16-snag-signoff.png",
+    "y0": 930,
+    "y1": 1880,
+    "width": 760
+  },
+  "storyMark": "NEW POST",
+  "storyFoot": "NEW ON THE FEED · @PLAVYN_1"
+}

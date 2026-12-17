@@ -1,0 +1,17 @@
+{
+  "id": "c06-before-slab-pour-7",
+  "kind": "device",
+  "mark": "CHECKLISTS",
+  "headline": "Run it on site.\n*Pass, fail, N/A.*",
+  "headlineSize": 92,
+  "sub": "A failed check raises a snag right from the list.",
+  "media": {
+    "img": "assets/screens/checklist-detail-prepour.png",
+    "y0": 180,
+    "y1": 1600,
+    "width": 820
+  },
+  "formats": [
+    "post"
+  ]
+}
