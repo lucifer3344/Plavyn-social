@@ -5,6 +5,20 @@ Every day: 9 AM IST one feed post (Saturdays: a carousel) and one story; 7 PM IS
 Goal: grow followers. Reels reach non-followers; image posts mostly reach existing followers (in Nov 2026 images reached ~0, reels 1–31).
 
 ## Learnings (from weekly reports — follow these; the Monday report updates them)
+Week to 2026-12-21: **2 followers (flat, 3rd week at 2).** 0 reels for the **fifth** week (scheduled-task list checked 12-21:
+still only "Plavyn daily Instagram" and "Plavyn weekly growth report" — no evening reel task). 7 feed items reached 2 accounts
+(d35 cover IS 456: 1 reach / 6 views; d37 meeting actions: 1 / 2; d36, d38, c05, d39: 0; d40 too new). **Non-follower reach
+was 0 for the whole week** — the first week ever; all reach came from our 2 followers. 0 comments, saves, shares, follows.
+- Feed posts alone have stopped reaching anyone new. Nothing else in the feed plan matters until reels post.
+- **IS-code tips get re-viewed:** d35 (IS 456 cover table) had 6 views from 1 account, the most of any feed post; c04 carousel
+  (4 views) was the previous high. Code-cited tables and checklists are the content people come back to — keep one a week.
+- c05 carousel reached 0 (c04 reached 1): no carousel edge at this scale, but keep Saturday carousels for depth.
+- Following jumped 59 → 88 by hand with 0 new followers. Mass-following isn't converting and a 88:2 ratio can look spammy
+  to visitors; follow only real engineers/architects/firms and engage with their posts instead.
+- Stuck reels re-dated to 12-22..12-26: r8 whatsapp (cards), r4 rfi (demo), r10 curing (cards), r9 submittals (demo), r7
+  measure (demo). None shares a topic with that day's feed post (d41 RFI tip, d42 reopen snag, d43 samples, d44 floors, c06
+  slab pour). Still don't make new reels until these five have posted.
+
 Week to 2026-12-14: **2 followers (flat).** 0 reels for the **fourth** week (scheduled-task list checked 12-14: still only
 "Plavyn daily Instagram" and "Plavyn weekly growth report"). 7 feed items reached 5 accounts (d29 architect visit, d30
 deshuttering, d32 your drive, c04 false-ceiling carousel, d33 design intent: 1 each; d31 0; d34 too new). 0 comments, saves,

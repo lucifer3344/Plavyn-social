@@ -34,7 +34,7 @@
     "media_id": "17887004871652463"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-22",
     "id": "r8-whatsapp-site",
     "video": "reels/out/r8-whatsapp-site.mp4",
     "cover": "reels/out/r8-whatsapp-site-cover.jpg",
@@ -42,7 +42,7 @@
     "media_id": null
   },
   {
-    "date": "2026-12-16",
+    "date": "2026-12-23",
     "id": "r4-rfi-on-record",
     "video": "reels/out/r4-rfi-on-record.mp4",
     "cover": "reels/out/r4-rfi-on-record-cover.jpg",
@@ -50,7 +50,7 @@
     "media_id": null
   },
   {
-    "date": "2026-12-17",
+    "date": "2026-12-24",
     "id": "r10-curing",
     "video": "reels/out/r10-curing.mp4",
     "cover": "reels/out/r10-curing-cover.jpg",
@@ -58,19 +58,19 @@
     "media_id": null
   },
   {
-    "date": "2026-12-18",
-    "id": "r7-measure",
-    "video": "reels/out/r7-measure.mp4",
-    "cover": "reels/out/r7-measure-cover.jpg",
-    "caption": "No scale rule? Measure on the sheet.\n\nSet the scale from one known length, tap two points, and read it in metres and feet-inches together. Right on site, no printout.\n\nMetres or feet-inches on your site? Comment below.\n\n#architects #constructiondrawings #civilengineering #siteengineer #constructionindia",
-    "media_id": null
-  },
-  {
-    "date": "2026-12-19",
+    "date": "2026-12-25",
     "id": "r9-submittals",
     "video": "reels/out/r9-submittals.mp4",
     "cover": "reels/out/r9-submittals-cover.jpg",
     "caption": "Shop drawings stuck in someone's inbox?\n\nIn Plavyn every submittal has a number, a reviewer, a due date and a status: in review, approved as noted, or revise and resubmit. Everyone sees where it stands.\n\nFollow @plavyn_1 for more ways to run a cleaner site.\n\n#shopdrawings #architects #mep #siteengineer #constructionindia",
+    "media_id": null
+  },
+  {
+    "date": "2026-12-26",
+    "id": "r7-measure",
+    "video": "reels/out/r7-measure.mp4",
+    "cover": "reels/out/r7-measure-cover.jpg",
+    "caption": "No scale rule? Measure on the sheet.\n\nSet the scale from one known length, tap two points, and read it in metres and feet-inches together. Right on site, no printout.\n\nMetres or feet-inches on your site? Comment below.\n\n#architects #constructiondrawings #civilengineering #siteengineer #constructionindia",
     "media_id": null
   }
 ]
