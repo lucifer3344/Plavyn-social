@@ -1,0 +1,17 @@
+{
+  "id": "c07-before-painting-7",
+  "kind": "device",
+  "mark": "CHECKLISTS",
+  "headline": "Make it a checklist.\n*Run it room by room.*",
+  "headlineSize": 88,
+  "sub": "Pass, fail or N/A for every check, on site.",
+  "media": {
+    "img": "assets/screens/09-checklists.png",
+    "y0": 380,
+    "y1": 1120,
+    "width": 820
+  },
+  "formats": [
+    "post"
+  ]
+}

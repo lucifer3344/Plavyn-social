@@ -1,0 +1,16 @@
+{
+  "id": "d50-plan-2027",
+  "kind": "device",
+  "mark": "PLANNER · PHASES",
+  "headline": "2027 starts\n*with a plan.*",
+  "headlineSize": 104,
+  "sub": "Phases from foundation to handover, each with an owner.",
+  "media": {
+    "img": "assets/screens/13-planner.png",
+    "y0": 380,
+    "y1": 1520,
+    "width": 820
+  },
+  "storyMark": "NEW POST",
+  "storyFoot": "NEW ON THE FEED · @PLAVYN_1"
+}

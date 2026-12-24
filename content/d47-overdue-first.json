@@ -1,0 +1,16 @@
+{
+  "id": "d47-overdue-first",
+  "kind": "device",
+  "mark": "TASKS · SCHEDULE",
+  "headline": "What's overdue\n*on site today?*",
+  "headlineSize": 100,
+  "sub": "Overdue first, then by due date, with priority and owner.",
+  "media": {
+    "img": "assets/screens/08-tasks-schedule.png",
+    "y0": 640,
+    "y1": 1500,
+    "width": 820
+  },
+  "storyMark": "NEW POST",
+  "storyFoot": "NEW ON THE FEED · @PLAVYN_1"
+}

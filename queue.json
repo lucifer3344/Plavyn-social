@@ -547,5 +547,85 @@
       "out/c06-before-slab-pour-6-post.jpg",
       "out/c06-before-slab-pour-7-post.jpg"
     ]
+  },
+  {
+    "date": "2026-12-27",
+    "id": "d45-pm-six-questions",
+    "post": "out/d45-pm-six-questions-post.jpg",
+    "story": "out/d45-pm-six-questions-story.jpg",
+    "caption": "Project manager pain: the same 6 questions on every site call.\n\nWhich drawing is current? Is the sample approved? Who's fixing that snag? In Plavyn the answers sit in one project: drawings, submittals, snags, RFIs, tasks and the site diary.\n\nWhich one do you answer most? Tell us in the comments.\n\n#projectmanager #constructionmanagement #siteengineer #sitelife #constructionindia",
+    "post_media_id": null,
+    "story_media_id": null,
+    "alt_text": "List of six questions project managers and site engineers answer on every site call, from which drawing is current to what happened on site yesterday."
+  },
+  {
+    "date": "2026-12-28",
+    "id": "d46-revised-drawing",
+    "post": "out/d46-revised-drawing-post.jpg",
+    "story": "out/d46-revised-drawing-story.jpg",
+    "caption": "Architects: every revised construction drawing should carry these 6.\n\nA revision number, the date, a cloud around the change and a note on what changed. Plus its status and who it went to, so site never builds off the wrong sheet. Follow your office's drawing standard where it differs.\n\nSend this to whoever issues your drawings.\n\n#architects #constructiondrawings #shopdrawings #structuralengineering #constructionindia",
+    "post_media_id": null,
+    "story_media_id": null,
+    "alt_text": "Checklist for architects and consultants: six things every revised construction drawing should show, including revision number, date, revision cloud and issue status."
+  },
+  {
+    "date": "2026-12-29",
+    "id": "d47-overdue-first",
+    "post": "out/d47-overdue-first-post.jpg",
+    "story": "out/d47-overdue-first-story.jpg",
+    "caption": "Construction management: what's overdue on site today?\n\nPlavyn's task schedule puts overdue work first, then everything else by due date, each with its priority and owner. The fire NOC walkthrough doesn't hide behind next week's orders.\n\nWhat's overdue on your site this week? Tell us below.\n\n#constructionmanagement #projectmanager #siteengineer #civilengineering #constructionindia",
+    "post_media_id": null,
+    "story_media_id": null,
+    "alt_text": "Plavyn task schedule on an iPhone with an overdue fire NOC walkthrough marked critical above a steel order, for site engineers and project managers."
+  },
+  {
+    "date": "2026-12-30",
+    "id": "d48-cubes-is456",
+    "post": "out/d48-cubes-is456-post.jpg",
+    "story": "out/d48-cubes-is456-story.jpg",
+    "caption": "Site engineer tip: how many concrete cube samples, as per IS 456.\n\nIS 456 Cl. 15.2.2 sets sampling by the quantity of concrete: 1 sample up to 5 m³, 4 for 31–50 m³, then one more for every extra 50 m³, and at least one per shift, with 3 cubes per sample for the 28-day test. Follow your spec and consultant where they ask for more.\n\nSave this for your next pour.\n\n#siteengineer #concrete #qualitycontrol #civilengineering #constructionindia",
+    "post_media_id": null,
+    "story_media_id": null,
+    "alt_text": "IS 456 concrete cube sampling table for site engineers: number of samples by quantity of concrete, at least one per shift, three cubes per sample."
+  },
+  {
+    "date": "2026-12-31",
+    "id": "d49-architect-team",
+    "post": "out/d49-architect-team-post.jpg",
+    "story": "out/d49-architect-team-story.jpg",
+    "caption": "Architects and consultants: on the same construction drawing set as site.\n\nIn Plavyn you add the developer, architect, structural and MEP consultants and contractor to one project team, each with their own access. Drawings and the diary can live in your team's OneDrive or Google Drive.\n\nSend this to the architect on your project.\n\n#architects #mep #structuralengineering #projectmanager #constructionindia",
+    "post_media_id": null,
+    "story_media_id": null,
+    "alt_text": "Plavyn project team screen on an iPhone listing the developer, architect, contractor and structural consultant on one construction project."
+  },
+  {
+    "date": "2027-01-01",
+    "id": "d50-plan-2027",
+    "post": "out/d50-plan-2027-post.jpg",
+    "story": "out/d50-plan-2027-story.jpg",
+    "caption": "Construction planning for 2027: start with the phases. Happy New Year from Plavyn.\n\nPlavyn's planner lays out your phases, from foundation and basement to finishes and handover, each with an owner, against the dates. Add phases as the project grows.\n\nWhat's the first phase on your site this year? Tell us in the comments.\n\n#constructionmanagement #projectmanager #civilengineering #sitelife #constructionindia",
+    "post_media_id": null,
+    "story_media_id": null,
+    "alt_text": "Plavyn planner on an iPhone with construction phases from foundation and basement to finishes and handover on a timeline, for project managers."
+  },
+  {
+    "date": "2027-01-02",
+    "id": "c07-before-painting",
+    "post": "out/c07-before-painting-1-post.jpg",
+    "story": "out/c07-before-painting-1-story.jpg",
+    "caption": "Site engineer checklist: before you paint the walls, 5 checks.\n\nPlaster cured and dry, cracks and holes filled, services done and patched, the right primer, and the shade approved on a sample patch. Follow the paint maker's spec and your architect where they differ.\n\nSave this before the painters arrive.\n\n#interiorfinishing #siteengineer #qualitycontrol #architects #constructionindia",
+    "post_media_id": null,
+    "story_media_id": null,
+    "alt_text": "Carousel cover: before you paint the walls, 5 checks for site engineers and architects. Plaster, cracks, services, primer and shade approval.",
+    "type": "carousel",
+    "slides": [
+      "out/c07-before-painting-1-post.jpg",
+      "out/c07-before-painting-2-post.jpg",
+      "out/c07-before-painting-3-post.jpg",
+      "out/c07-before-painting-4-post.jpg",
+      "out/c07-before-painting-5-post.jpg",
+      "out/c07-before-painting-6-post.jpg",
+      "out/c07-before-painting-7-post.jpg"
+    ]
   }
 ]

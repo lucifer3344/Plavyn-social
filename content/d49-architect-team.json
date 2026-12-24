@@ -1,0 +1,16 @@
+{
+  "id": "d49-architect-team",
+  "kind": "device",
+  "mark": "ARCHITECTS · TEAM",
+  "headline": "Your architect,\n*on the same set.*",
+  "headlineSize": 96,
+  "sub": "Developer, architect, contractor and structural: one team.",
+  "media": {
+    "img": "assets/screens/11-team.png",
+    "y0": 880,
+    "y1": 1900,
+    "width": 820
+  },
+  "storyMark": "NEW POST",
+  "storyFoot": "NEW ON THE FEED · @PLAVYN_1"
+}
