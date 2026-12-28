@@ -254,6 +254,52 @@
       "reels": 0,
       "carousels": 1
     },
-    "notes": "Fifth week with 0 reels: scheduled-task list on 12-21 still has no evening reel task (only 'Plavyn daily Instagram' and 'Plavyn weekly growth report'). Followers flat at 2. First week with 0 non-follower reach: all reach came from the 2 followers. Follows jumped 59 -> 88 (by hand, not a scheduled task), with no follower gain. c05 carousel reached 0. d40 (posted today) not yet measured. Re-dated stuck reels to 12-22..12-26 (r8 cards, r4 demo, r10 cards, r9 demo, r7 demo)."
+    "notes": "Fifth week with 0 reels: scheduled-task list on 12-21 still has no evening reel task (only 'Plavyn daily Instagram' and 'Plavyn weekly growth report'). Followers flat at 2. First week with 0 non-follower reach: all reach came from the 2 followers. Follows jumped 59 -> 88 (by hand, not a scheduled task), with no follower gain. c05 carousel reached 0. d40 (posted today) not yet measured. Re-dated stuck reels to 12-22..12-26 (r8 cards, r4 demo, r10 cards, r9 demo, r7 demo).",
+    "prev_week_correction_2026_12_28": "d40-lap-is456 reach now 1, c05 now 1, d39 now 2: week total_reach 6 (image 5, carousel 1)."
+  },
+  {
+    "date": "2026-12-28",
+    "week": "2026-12-22..2026-12-28",
+    "followers": 2,
+    "follows": 130,
+    "media_count": 102,
+    "posts_this_week": {
+      "images": 6,
+      "reels": 0,
+      "carousels": 1,
+      "duplicate_posts": 0
+    },
+    "total_reach": 4,
+    "reel_reach": 0,
+    "image_reach": 3,
+    "carousel_reach": 1,
+    "account_reach_daily_sum": 4,
+    "account_reach_non_followers_daily_sum": 3,
+    "views_non_followers_daily_sum": 4,
+    "saves": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "follows_from_posts": 0,
+    "best": {
+      "id": "d43-material-samples",
+      "media_id": "18137017276838783",
+      "reach": 2,
+      "views": 2,
+      "note": "architect-facing submittals post; d42 reopen snag and c06 slab pour reached 1 each"
+    },
+    "worst_reel": null,
+    "prev_week": {
+      "range": "2026-12-15..2026-12-21",
+      "followers": 2,
+      "total_reach": 6,
+      "reel_reach": 0,
+      "image_reach": 5,
+      "carousel_reach": 1,
+      "images": 6,
+      "reels": 0,
+      "carousels": 1
+    },
+    "notes": "Sixth week with 0 reels: scheduled-task list on 12-28 still has no evening reel task (only 'Plavyn daily Instagram' and 'Plavyn weekly growth report'). Followers flat at 2 (4th week). Follows 88 -> 130 by hand, no follower gain. 0 comments in the last 7 days. d46 (posted today) not yet measured. Re-dated stuck reels to 12-29..01-02 (r8 cards, r4 demo, r10 cards, r9 demo, r7 demo)."
   }
 ]

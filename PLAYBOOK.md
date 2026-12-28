@@ -5,6 +5,19 @@ Every day: 9 AM IST one feed post (Saturdays: a carousel) and one story; 7 PM IS
 Goal: grow followers. Reels reach non-followers; image posts mostly reach existing followers (in Nov 2026 images reached ~0, reels 1–31).
 
 ## Learnings (from weekly reports — follow these; the Monday report updates them)
+Week to 2026-12-28: **2 followers (flat, 4th week at 2).** 0 reels for the **sixth** week (scheduled-task list checked 12-28:
+still only "Plavyn daily Instagram" and "Plavyn weekly growth report" — no evening reel task). 7 feed items reached 4 accounts
+(d43 samples 2; d42 reopen snag 1; c06 slab-pour carousel 1; d41, d44, d45: 0; d46 too new). Non-follower reach back to 3
+(from 0). 0 comments, saves, shares, follows. Following 88 → 130 by hand, still no follower gain.
+- **Best feed post was architect-facing:** d43 (submittals / sample approvals, `#architects #submittals`) reached 2. But d41
+  (RFI tip for architects) and d46 (revised drawing) reached 0, so at this scale it's still noise, not a pattern.
+- Product-only "build in public" posts (d44 floors) and pain-list posts without a tip (d45 six questions) reached 0. Prefer a
+  concrete checklist or code-cited tip on those days.
+- Stuck reels re-dated to 12-29..01-02: r8 whatsapp (cards), r4 rfi (demo), r10 curing (cards), r9 submittals (demo), r7
+  measure (demo). No same-topic clash with d47 overdue, d48 cubes, d49 architect team, d50 plan 2027, c07 painting.
+- The fix is not more feed content: the evening reel scheduled task has to exist. Kaushal must OK it (it posts publicly daily).
+  Pause hand-following (130 following vs 2 followers looks spammy) until reels run.
+
 Week to 2026-12-21: **2 followers (flat, 3rd week at 2).** 0 reels for the **fifth** week (scheduled-task list checked 12-21:
 still only "Plavyn daily Instagram" and "Plavyn weekly growth report" — no evening reel task). 7 feed items reached 2 accounts
 (d35 cover IS 456: 1 reach / 6 views; d37 meeting actions: 1 / 2; d36, d38, c05, d39: 0; d40 too new). **Non-follower reach
