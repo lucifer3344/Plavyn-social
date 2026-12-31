@@ -1,0 +1,17 @@
+{
+  "id": "d52-exposure-is456",
+  "kind": "list",
+  "mark": "SITE TIP · IS 456",
+  "headline": "RCC exposure class:\n*the minimums.*",
+  "headlineSize": 84,
+  "items": [
+    "Mild: M20, 300 kg/m³ cement, w/c 0.55",
+    "Moderate: M25, 300 kg/m³, w/c 0.50",
+    "Severe: M30, 320 kg/m³, w/c 0.45",
+    "Very severe: M35, 340 kg/m³, w/c 0.45",
+    "Extreme: M40, 360 kg/m³, w/c 0.40",
+    "From IS 456 Table 5; your spec may ask for more"
+  ],
+  "storyMark": "NEW POST",
+  "storyFoot": "NEW ON THE FEED · @PLAVYN_1"
+}

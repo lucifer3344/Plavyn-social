@@ -1,0 +1,16 @@
+{
+  "id": "d54-shop-drawing-review",
+  "kind": "list",
+  "mark": "ARCHITECTS · SHOP DRAWINGS",
+  "headline": "Reviewing shop drawings?\n*Check these 5.*",
+  "headlineSize": 80,
+  "items": [
+    "Based on the current design revision",
+    "Dimensions and levels match site",
+    "Materials match the approved samples",
+    "Interfaces with structure and MEP shown",
+    "Status marked: approved, with comments, or resubmit"
+  ],
+  "storyMark": "NEW POST",
+  "storyFoot": "NEW ON THE FEED · @PLAVYN_1"
+}

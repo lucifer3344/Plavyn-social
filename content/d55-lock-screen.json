@@ -1,0 +1,30 @@
+{
+  "id": "d55-lock-screen",
+  "kind": "widgets",
+  "mark": "WIDGETS · LOCK SCREEN",
+  "headline": "Your site,\n*on the lock screen.*",
+  "headlineSize": 92,
+  "sub": "What's overdue today and the site's open snags, RFIs and tasks, before you unlock.",
+  "media": [
+    {
+      "img": "assets/widgets/12-lock-my-day-rectangular.png",
+      "x0": 72,
+      "x1": 588,
+      "y0": 72,
+      "y1": 300,
+      "width": 760,
+      "radius": 60
+    },
+    {
+      "img": "assets/widgets/13-lock-site-pulse-rectangular.png",
+      "x0": 72,
+      "x1": 588,
+      "y0": 72,
+      "y1": 300,
+      "width": 760,
+      "radius": 60
+    }
+  ],
+  "storyMark": "NEW POST",
+  "storyFoot": "NEW ON THE FEED · @PLAVYN_1"
+}

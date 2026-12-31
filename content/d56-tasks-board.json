@@ -1,0 +1,16 @@
+{
+  "id": "d56-tasks-board",
+  "kind": "device",
+  "mark": "TASKS · BOARD",
+  "headline": "Who's on what?\n*Look at the board.*",
+  "headlineSize": 96,
+  "sub": "Open, in progress, done: every task with its priority, owner and due date.",
+  "media": {
+    "img": "assets/screens/07-tasks-board.png",
+    "y0": 480,
+    "y1": 1400,
+    "width": 820
+  },
+  "storyMark": "NEW POST",
+  "storyFoot": "NEW ON THE FEED · @PLAVYN_1"
+}

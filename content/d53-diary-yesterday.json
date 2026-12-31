@@ -1,0 +1,16 @@
+{
+  "id": "d53-diary-yesterday",
+  "kind": "device",
+  "mark": "SITE DIARY",
+  "headline": "What happened\n*on site yesterday?*",
+  "headlineSize": 92,
+  "sub": "One dated entry a day: pours, inspections, visits, weather.",
+  "media": {
+    "img": "assets/screens/12-diary.png",
+    "y0": 600,
+    "y1": 1545,
+    "width": 820
+  },
+  "storyMark": "NEW POST",
+  "storyFoot": "NEW ON THE FEED · @PLAVYN_1"
+}

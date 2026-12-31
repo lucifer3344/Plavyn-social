@@ -627,5 +627,85 @@
       "out/c07-before-painting-6-post.jpg",
       "out/c07-before-painting-7-post.jpg"
     ]
+  },
+  {
+    "date": "2027-01-03",
+    "id": "d51-rfi-who-has-it",
+    "post": "out/d51-rfi-who-has-it-post.jpg",
+    "story": "out/d51-rfi-who-has-it-story.jpg",
+    "caption": "Architects and consultants: which RFIs are still open, and who has them?\n\nIn Plavyn every RFI shows its status, who it's with and the date it's due, so an open question on beam depth doesn't wait two weeks unseen. Answered ones stay on record.\n\nSend this to the consultant who owes you an answer.\n\n#architects #rfi #structuralengineering #constructionmanagement #constructionindia",
+    "post_media_id": null,
+    "story_media_id": null,
+    "alt_text": "Plavyn RFI list on an iPhone with an open RFI to the structural consultant and an answered one from the architect, for architects and site engineers."
+  },
+  {
+    "date": "2027-01-04",
+    "id": "d52-exposure-is456",
+    "post": "out/d52-exposure-is456-post.jpg",
+    "story": "out/d52-exposure-is456-story.jpg",
+    "caption": "Site engineer tip: RCC exposure class and its minimums, from IS 456 Table 5.\n\nMild M20, moderate M25, severe M30, very severe M35, extreme M40, each with a minimum cement content and a maximum water-cement ratio. Your spec and structural consultant can ask for more, so follow them where they do.\n\nSave this for your next mix design check.\n\n#siteengineer #concrete #rcc #structuralengineering #constructionindia",
+    "post_media_id": null,
+    "story_media_id": null,
+    "alt_text": "IS 456 Table 5 for site engineers: minimum grade, minimum cement content and maximum water-cement ratio for RCC in mild to extreme exposure."
+  },
+  {
+    "date": "2027-01-05",
+    "id": "d53-diary-yesterday",
+    "post": "out/d53-diary-yesterday-post.jpg",
+    "story": "out/d53-diary-yesterday-story.jpg",
+    "caption": "Site diary: what happened on site yesterday?\n\nPlavyn's diary keeps one dated entry a day, with the pour, the inspection, the consultant's visit and the weather, searchable by the whole team. No more scrolling a WhatsApp group to find it.\n\nWho writes the site diary on your project? Tell us below.\n\n#siteengineer #projectmanager #constructionmanagement #sitelife #constructionindia",
+    "post_media_id": null,
+    "story_media_id": null,
+    "alt_text": "Plavyn site diary on an iPhone with dated entries about a slab pour, a waterproofing test and sample approvals, for site engineers and project managers."
+  },
+  {
+    "date": "2027-01-06",
+    "id": "d54-shop-drawing-review",
+    "post": "out/d54-shop-drawing-review-post.jpg",
+    "story": "out/d54-shop-drawing-review-story.jpg",
+    "caption": "Architects: reviewing shop drawings? Check these 5 first.\n\nIs it based on the current design revision, do dimensions and levels match site, do materials match the approved samples, are interfaces with structure and MEP shown, and is the status marked clearly. Follow your office's review process where it differs.\n\nSend this to whoever reviews your shop drawings.\n\n#architects #shopdrawings #submittals #mep #constructionindia",
+    "post_media_id": null,
+    "story_media_id": null,
+    "alt_text": "Checklist for architects and consultants reviewing shop drawings: current revision, dimensions and levels, approved materials, structure and MEP interfaces, review status."
+  },
+  {
+    "date": "2027-01-07",
+    "id": "d55-lock-screen",
+    "post": "out/d55-lock-screen-post.jpg",
+    "story": "out/d55-lock-screen-story.jpg",
+    "caption": "Construction management on your lock screen: what's overdue today?\n\nPlavyn's lock screen widgets show your day, with overdue and due-today tasks, and the site's open snags, RFIs and tasks, before you unlock your iPhone.\n\nSave this and set it up before your next site walk.\n\n#constructionmanagement #siteengineer #projectmanager #civilengineering #constructionindia",
+    "post_media_id": null,
+    "story_media_id": null,
+    "alt_text": "Two Plavyn lock screen widgets: my day with one overdue task, and a project with open snags, RFIs and tasks, for site engineers and project managers."
+  },
+  {
+    "date": "2027-01-08",
+    "id": "d56-tasks-board",
+    "post": "out/d56-tasks-board-post.jpg",
+    "story": "out/d56-tasks-board-story.jpg",
+    "caption": "Project manager question: who's on what on site this week?\n\nPlavyn's task board shows every task as open, in progress or done, each with its priority, owner and due date. The TMT order and the fire NOC walkthrough sit side by side, not in three chats.\n\nHow do you track site tasks today? Tell us below.\n\n#projectmanager #constructionmanagement #siteengineer #civilengineering #constructionindia",
+    "post_media_id": null,
+    "story_media_id": null,
+    "alt_text": "Plavyn task board on an iPhone with open and in-progress site tasks, each with priority, owner and due date, for project managers and site engineers."
+  },
+  {
+    "date": "2027-01-09",
+    "id": "c08-before-blockwork",
+    "post": "out/c08-before-blockwork-1-post.jpg",
+    "story": "out/c08-before-blockwork-1-story.jpg",
+    "caption": "Site engineer checklist: before you start blockwork, 5 checks.\n\nWalls marked off the current drawing, openings and lintels checked, services planned first, ties to the frame as specified, and blocks and mortar approved. Follow your spec, structural consultant and block maker where they differ.\n\nSave this before the masons start.\n\n#siteengineer #qualitycontrol #constructiondrawings #civilengineering #constructionindia",
+    "post_media_id": null,
+    "story_media_id": null,
+    "alt_text": "Carousel cover: before you start blockwork, 5 checks for site engineers. Wall marking from the current drawing, openings, services, ties and approved blocks.",
+    "type": "carousel",
+    "slides": [
+      "out/c08-before-blockwork-1-post.jpg",
+      "out/c08-before-blockwork-2-post.jpg",
+      "out/c08-before-blockwork-3-post.jpg",
+      "out/c08-before-blockwork-4-post.jpg",
+      "out/c08-before-blockwork-5-post.jpg",
+      "out/c08-before-blockwork-6-post.jpg",
+      "out/c08-before-blockwork-7-post.jpg"
+    ]
   }
 ]

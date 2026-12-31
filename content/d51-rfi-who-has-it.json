@@ -1,0 +1,16 @@
+{
+  "id": "d51-rfi-who-has-it",
+  "kind": "device",
+  "mark": "ARCHITECTS · RFIs",
+  "headline": "RFI still open?\n*See who has it.*",
+  "headlineSize": 96,
+  "sub": "Every RFI shows its status, who it's with and the date it's due.",
+  "media": {
+    "img": "assets/screens/05-rfis.png",
+    "y0": 0,
+    "y1": 1150,
+    "width": 820
+  },
+  "storyMark": "NEW POST",
+  "storyFoot": "NEW ON THE FEED · @PLAVYN_1"
+}

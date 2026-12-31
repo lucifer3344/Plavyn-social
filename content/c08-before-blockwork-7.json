@@ -1,0 +1,17 @@
+{
+  "id": "c08-before-blockwork-7",
+  "kind": "device",
+  "mark": "CHECKLISTS",
+  "headline": "Make it a checklist.\n*Run it wall by wall.*",
+  "headlineSize": 88,
+  "sub": "Pass, fail or N/A for every check, on site.",
+  "media": {
+    "img": "assets/screens/18-checklist-detail.png",
+    "y0": 0,
+    "y1": 1500,
+    "width": 820
+  },
+  "formats": [
+    "post"
+  ]
+}
